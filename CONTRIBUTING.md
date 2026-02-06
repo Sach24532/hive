@@ -23,6 +23,11 @@ To prevent duplicate work and respect contributors' time, we require issue assig
 
 You may submit PRs without prior assignment for:
 - **Documentation:** Fixing typos or clarifying instructions — add the `documentation` label or include `doc`/`docs` in your PR title to bypass the linked issue requirement
+
+
+  For first-time contributors, documentation updates are the recommended way to get started and do not require prior issue assignment.  
+  This includes small clarifications, onboarding notes, and README improvements.
+  
 - **Micro-fixes:** Add the `micro-fix` label or include `micro-fix` in your PR title to bypass the linked issue requirement. Micro-fixes must meet **all** qualification criteria:
 
   | Qualifies | Disqualifies |
